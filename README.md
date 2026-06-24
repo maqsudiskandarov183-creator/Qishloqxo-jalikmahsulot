@@ -1,0 +1,2 @@
+# Qishloqxo-jalikmahsulot
+Yahshi
